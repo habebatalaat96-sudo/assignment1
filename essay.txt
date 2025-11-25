@@ -1,0 +1,45 @@
+
+Q1)
+forEach -->  Used only with arrays
+              not use break , continue
+            not works perfectly with async/await.
+
+for of --> Used with Arrays , Strings , Maps, Sets, NodeLists , Generator functions 
+           use break , continue
+           Works perfectly with async/await.
+
+
+Q2))
+
+hoisting ---> ممكن استدعي ال declaration function الاول قبل ما اعملها initialization اما ال expression function مينفعش
+وال hoisting ينفع مع ال var بس اما ال let , const هيدي ايرور
+
+TDZ --> accessing let and const values before they are initialized can cause a ReferenceError because of something called the temporal dead zone.
+
+Q3))
+
+== : compare (value)
+=== : compare (value and data type)
+
+Q4))
+Used to handling error , 
+ the code is run inside try.
+
+if  error is not exist --> catch is skipped.
+
+if an error happens, JavaScript jumps immediately to catch.
+
+Q5)) 
+
+Conversion --> convert one value from type to another type
+
+ex : 
+ convert to Number 
+ Number("22") ,
+
+Coercion --> JavaScript converts automatically.
+
+ex :
+
+console.log("5" + 3 )
+output = 53
